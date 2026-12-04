@@ -1,55 +1,21 @@
-<div align="center">
-  <h1>🛒 Online Grocery Shopping App</h1>
-  <p><strong>A shopping flow for browsing products, adjusting a cart, and reviewing a mock order.</strong></p>
-  <p><img src="https://img.shields.io/badge/Status-Planned-f59e0b?style=for-the-badge" alt="Status: Planned" /> <img src="https://img.shields.io/badge/Project-Learning%20Build-7c3aed?style=for-the-badge" alt="Learning project" /></p>
-</div>
+<div align="center"><h1>🛒 Good Basket — Grocery Shopping</h1><p><strong>A small storefront with product search, a persistent cart, and simulated checkout.</strong></p><p><img src="https://img.shields.io/badge/Status-Front--end%20MVP-4f9b50?style=for-the-badge" alt="Front-end MVP"></p></div>
 
-> 🚧 **Status: Planned.** This repository currently documents the project brief; application code has not started yet. The proposed stack may change as the project is built.
+## Features
 
-## 🧭 Project overview
+- Browse sample products by category or search
+- Add products and adjust basket quantities
+- View a live demo total and place a simulated order
+- Keep the cart and recent demo orders in browser `localStorage`
+- Reset the local demo state
 
-A shopping flow for browsing products, adjusting a cart, and reviewing a mock order. Checkout will be simulated for learning. No real payment information or orders will be collected.
+## Tech stack
 
-## ✨ Planned features
+HTML, CSS, vanilla JavaScript, and browser `localStorage`.
 
-- Browse and search a sample grocery catalogue
-- Add items and update cart quantities
-- Review totals and a mock checkout summary
-- Display a demo order confirmation
+## Run locally
 
-## 🧱 Proposed tech stack
+Open `index.html` in a modern browser. No install step is required.
 
-| Area | Planned tools | Purpose |
-|---|---|---|
-| Front end | HTML · CSS · JavaScript · React · Bootstrap | Build a responsive, accessible interface |
-| Back end | Node.js · Express | Add application routes and business logic |
-| Database | MongoDB | Store demo records during the learning build |
-| Version control | Git · GitHub | Track progress and document changes |
+## Demo note
 
-## 🎯 Learning goals
-
-Practice reusable UI components, cart state, API integration, and order summaries.
-
-## 🗺️ Build roadmap
-
-- [ ] Confirm requirements and sketch the main screens
-- [ ] Build the responsive front-end experience
-- [ ] Add the server routes and data storage
-- [ ] Add validation, loading, empty, and error states
-- [ ] Add setup instructions and screenshots after implementation
-
-## 📸 Screenshots
-
-Screenshots will be added after the interface exists.
-
-## ▶️ Run locally
-
-Not available yet: this repository contains the plan only. Local setup steps will be added when implementation begins.
-
-## 🔎 Project note
-
-Checkout will be simulated for learning. No real payment information or orders will be collected.
-
----
-
-<div align="center"><sub>Built as a full-stack web development learning project.</sub></div>
+Prices and products are fictional. Checkout does not accept payment details, reserve stock, or arrange delivery.
